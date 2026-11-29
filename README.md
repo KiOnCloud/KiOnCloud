@@ -25,10 +25,10 @@ Full-stack engineer building cloud-native, serverless systems with **.NET** and 
   <img src="assets/stats-light.svg" width="100%" alt="3+ years on AWS and GCP. 150k devices served, built for 500k+. 7-person product team led. 3 AWS certifications including Solutions Architect Professional.">
 </picture>
 
-**Now** — Dev lead of a 7-person team building a workspace-booking platform on NestJS, Angular, DynamoDB, Fargate and CDK.<br>
-**Applied AI** — Sub-lead of my company's applied-AI group, building agent kits on Claude Code for testers and developers.<br>
-**Systems** — Designed a near-real-time, event-driven platform serving 150k devices and built for 500k+.<br>
-**Certified** — AWS Solutions Architect – Professional · Solutions Architect – Associate · Developer – Associate.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/highlights-dark.svg">
+  <img src="assets/highlights-light.svg" width="100%" alt="Now: dev lead of a 7-person team building a workspace-booking platform on NestJS, Angular, DynamoDB, Fargate and CDK. Applied AI: sub-lead of the applied-AI group, building Claude Code kits for testers and developers. Systems: near-real-time, event-driven platform serving 150k devices, designed for 500k+.">
+</picture>
 
 <br>
 
@@ -37,13 +37,10 @@ Full-stack engineer building cloud-native, serverless systems with **.NET** and 
   <img src="assets/section-toolbox-light.svg" width="100%" alt="Toolbox">
 </picture>
 
-**Languages** — TypeScript · C# · Python<br>
-**Frameworks** — .NET · NestJS · Angular<br>
-**Cloud** — AWS · GCP · Firebase · Google Workspace<br>
-**DevOps & IaC** — AWS CDK · CloudFormation · Terraform · Docker<br>
-**Databases** — Oracle · MySQL · DynamoDB · Aurora<br>
-**Testing** — Jest · xUnit<br>
-**AI tooling** — Claude Code · Agent Skills · MCP
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg">
+  <img src="assets/toolbox-light.svg" width="100%" alt="Languages: TypeScript, C#, Python. Frameworks: .NET, NestJS, Angular. Cloud: AWS, GCP, Firebase, Google Workspace. DevOps and IaC: AWS CDK, CloudFormation, Terraform, Docker. Databases: Oracle, MySQL, DynamoDB, Aurora. Testing: Jest, xUnit. AI tooling: Claude Code, Agent Skills, MCP.">
+</picture>
 
 <br>
 
