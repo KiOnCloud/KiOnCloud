@@ -14,8 +14,8 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-about-dark.svg">
-  <img src="assets/section-about-light.svg" width="100%" alt="About">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-about-dark.svg?v=2">
+  <img src="assets/section-about-light.svg?v=2" height="28" alt="About">
 </picture>
 
 Full-stack engineer building cloud-native, serverless systems with **.NET** and **Angular** on **AWS** and **GCP**. I own features end-to-end, from UI to infrastructure, and I build AI agent tooling that automates testing and engineering workflows.
@@ -33,8 +33,8 @@ Full-stack engineer building cloud-native, serverless systems with **.NET** and 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-toolbox-dark.svg">
-  <img src="assets/section-toolbox-light.svg" width="100%" alt="Toolbox">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-toolbox-dark.svg?v=2">
+  <img src="assets/section-toolbox-light.svg?v=2" height="28" alt="Toolbox">
 </picture>
 
 <picture>
@@ -45,8 +45,8 @@ Full-stack engineer building cloud-native, serverless systems with **.NET** and 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-activity-dark.svg">
-  <img src="assets/section-activity-light.svg" width="100%" alt="Activity">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-activity-dark.svg?v=2">
+  <img src="assets/section-activity-light.svg?v=2" height="28" alt="Activity">
 </picture>
 
 <p align="center">

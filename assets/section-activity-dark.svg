@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 44" width="1200" height="44" role="img" aria-label="Activity">
-  <text x="2" y="30" font-family="Georgia, 'Times New Roman', Times, serif" font-size="24" font-style="italic" fill="#D97757">03</text>
-  <text x="48" y="29" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="5" fill="#FAF9F5">ACTIVITY</text>
-  <line x1="206" y1="24" x2="1198" y2="24" stroke="#FAF9F5" stroke-opacity="0.25"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 252 32" width="252" height="32" role="img" aria-label="Activity">
+  <text x="2" y="23" font-family="Georgia, 'Times New Roman', Times, serif" font-size="23" font-style="italic" fill="#D97757">03</text>
+  <text x="46" y="22" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="5" fill="#FAF9F5">ACTIVITY</text>
+  <line x1="188" y1="17" x2="250" y2="17" stroke="#D97757" stroke-opacity="0.8" stroke-width="1.5"/>
 </svg>
