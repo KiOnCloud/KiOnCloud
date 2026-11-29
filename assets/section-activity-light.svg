@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 44" width="1200" height="44" role="img" aria-label="Activity">
+  <text x="2" y="30" font-family="Georgia, 'Times New Roman', Times, serif" font-size="24" font-style="italic" fill="#D97757">03</text>
+  <text x="48" y="29" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="5" fill="#141413">ACTIVITY</text>
+  <line x1="206" y1="24" x2="1198" y2="24" stroke="#141413" stroke-opacity="0.25"/>
+</svg>

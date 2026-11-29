@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 48" width="136" height="48" role="img" aria-label="Email">
+  <rect x="1" y="1" width="134" height="46" rx="23" fill="#1F1E1D" stroke="#FAF9F5" stroke-opacity="0.22"/>
+  <g transform="translate(22 13)"><rect x="1" y="3" width="20" height="16" rx="2.5" fill="none" stroke="#D97757" stroke-width="2"/><polyline points="2,5 11,12.5 20,5" fill="none" stroke="#D97757" stroke-width="2" stroke-linejoin="round"/></g>
+  <text x="56" y="30" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="1.5" fill="#FAF9F5">EMAIL</text>
+</svg>

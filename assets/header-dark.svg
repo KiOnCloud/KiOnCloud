@@ -1,13 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Kien (Asher) Thai, Full-stack Engineer">
+  <style>
+    .ring { transform-origin: 1030px 160px; animation: spin 90s linear infinite; }
+    .rise { animation: rise 1.2s ease-out both; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) { .ring, .rise { animation: none; } }
+  </style>
   <rect width="1200" height="320" rx="16" fill="#1F1E1D"/>
   <rect x="14" y="14" width="1172" height="292" rx="8" fill="none" stroke="#FAF9F5" stroke-opacity="0.18"/>
-  <text x="72" y="98" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="4" fill="#D97757">FULL-STACK ENGINEER  ·  HO CHI MINH CITY</text>
-  <text x="70" y="190" font-family="Georgia, 'Times New Roman', Times, serif" font-size="88" fill="#FAF9F5">Kien (Asher) Thai</text>
-  <line x1="72" y1="222" x2="520" y2="222" stroke="#FAF9F5" stroke-opacity="0.28"/>
-  <text x="72" y="262" font-family="Georgia, 'Times New Roman', Times, serif" font-size="24" font-style="italic" fill="#B0AEA5">Cloud-native systems on AWS  ·  AI agent tooling for engineering teams</text>
-  <circle cx="1030" cy="160" r="112" fill="none" stroke="#D97757" stroke-opacity="0.45"/>
+  <g class="rise">
+    <text x="72" y="98" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="4" fill="#D97757">FULL-STACK ENGINEER  ·  HO CHI MINH CITY</text>
+    <text x="70" y="190" font-family="Georgia, 'Times New Roman', Times, serif" font-size="88" fill="#FAF9F5">Kien (Asher) Thai</text>
+    <line x1="72" y1="222" x2="520" y2="222" stroke="#FAF9F5" stroke-opacity="0.28"/>
+    <text x="72" y="262" font-family="Georgia, 'Times New Roman', Times, serif" font-size="24" font-style="italic" fill="#B0AEA5">Cloud-native systems on AWS  ·  AI agent tooling for engineering teams</text>
+  </g>
+  <circle class="ring" cx="1030" cy="160" r="114" fill="none" stroke="#D97757" stroke-opacity="0.7" stroke-width="1.5" stroke-dasharray="2 9"/>
   <circle cx="1030" cy="160" r="90" fill="#D97757"/>
-  <g fill="#1F1E1D">
+  <clipPath id="sun"><circle cx="1030" cy="160" r="90"/></clipPath>
+  <g fill="#1F1E1D" clip-path="url(#sun)">
     <rect x="930" y="168" width="200" height="5"/>
     <rect x="930" y="186" width="200" height="8"/>
     <rect x="930" y="208" width="200" height="11"/>
