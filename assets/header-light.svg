@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Kien (Asher) Thai, Full-stack Engineer">
+  <rect width="1200" height="320" rx="16" fill="#F0EEE6"/>
+  <rect x="14" y="14" width="1172" height="292" rx="8" fill="none" stroke="#141413" stroke-opacity="0.18"/>
+  <text x="72" y="98" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="4" fill="#D97757">FULL-STACK ENGINEER  ·  HO CHI MINH CITY</text>
+  <text x="70" y="190" font-family="Georgia, 'Times New Roman', Times, serif" font-size="88" fill="#141413">Kien (Asher) Thai</text>
+  <line x1="72" y1="222" x2="520" y2="222" stroke="#141413" stroke-opacity="0.28"/>
+  <text x="72" y="262" font-family="Georgia, 'Times New Roman', Times, serif" font-size="24" font-style="italic" fill="#5E5D59">Cloud-native systems on AWS  ·  AI agent tooling for engineering teams</text>
+  <circle cx="1030" cy="160" r="112" fill="none" stroke="#D97757" stroke-opacity="0.45"/>
+  <circle cx="1030" cy="160" r="90" fill="#D97757"/>
+  <g fill="#F0EEE6">
+    <rect x="930" y="168" width="200" height="5"/>
+    <rect x="930" y="186" width="200" height="8"/>
+    <rect x="930" y="208" width="200" height="11"/>
+    <rect x="930" y="232" width="200" height="14"/>
+  </g>
+</svg>

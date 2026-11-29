@@ -1,149 +1,52 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=200&section=header&text=Kien%20Thai&fontSize=80&fontAlignY=35&animation=twinkling&fontColor=fff" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Kien (Asher) Thai, Full-stack Engineer">
+</picture>
 
-  <h3>Full-Stack Web Developer | Cloud Architect | AI/ML Enthusiast</h3>
-
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/trungkiendev/)
-  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:trungkiendev@example.com)
-  [![GitHub followers](https://img.shields.io/github/followers/KiOnCloud?style=for-the-badge&logo=github)](https://github.com/KiOnCloud)
-
-</div>
-
----
-
-## 👋 About Me
-
-Full-stack web developer with **3+ years of experience** building scalable web applications and cloud-native solutions. Specialized in **.NET**,  **Angular**, **React** and **AWS cloud architecture**.
-
-- 🔭 **Currently**: Full-Stack Web Developer specializing in cloud-based enterprise applications
-- 💼 **Experience**: 3+ years in web development with focus on AWS infrastructure and microservices
-- 🎯 **Focus**: Building intelligent, scalable systems that bridge backend, cloud, and AI/ML
-- 🌱 **Learning**: Advanced Rust for systems programming & production-ready ML deployments
-- ⚡ **Approach**: Coffee-driven development with a passion for clean architecture and optimal performance
-
----
-
-<!---
-## 🚀 Featured Projects
-
-<div align="left">
-
-### 📄 [PDF Editor Demo](https://github.com/KiOnCloud/pdf-editor-demo)
-> Modern web-based PDF editing application with real-time collaboration features
-
-**Tech Stack**: React, TypeScript, Node.js, AWS S3
-**Highlights**: Client-side rendering, cloud storage integration, responsive UI
-🔗 **[View Repository →](https://github.com/KiOnCloud/pdf-editor-demo)**
-
----
-
-### 💰 [FinOps Demo 3](https://github.com/KiOnCloud/FinOps_DEMO_3)
-> Financial operations management system with cloud cost optimization and analytics
-
-**Tech Stack**: .NET Core, React, AWS Lambda, DynamoDB
-**Highlights**: Serverless architecture, real-time cost tracking, automated reporting
-🔗 **[View Repository →](https://github.com/KiOnCloud/FinOps_DEMO_3)**
-
-</div>
-
----
--->
-
-## 💻 Tech Stack
-
-### Core Technologies
-<p>
-<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#"/>
-<img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET"/>
-<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-<img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-</p>
-
-### Frontend Development
-<p>
-<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native"/>
-<img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind"/>
-<img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="SASS"/>
-</p>
-
-### Backend & Frameworks
-<p>
-<img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS"/>
-<img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
-</p>
-
-### Cloud & DevOps
-<p>
-<img src="https://img.shields.io/badge/Amazon_AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS"/>
-<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" alt="GCP"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-<img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-</p>
-
-### Databases
-<p>
-<img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-<img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle"/>
-<img src="https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white" alt="DynamoDB"/>
-</p>
-
-### AI/ML & Data Science
-<p>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
-</p>
-
-### Currently Exploring
-<p>
-<img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust"/>
-<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go"/>
-<img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress"/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/trungkiendev/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:trungkien1412.dev@gmail.com">Email</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/KiOnCloud/Kien-TT_Resume_Latex/blob/main/Kien_TT_Resume.pdf">Resume</a>
 </p>
 
 ---
 
-## 📈 Activity Graph
+### About
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KiOnCloud&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph"/>
-</div>
+Full-stack engineer with **3+ years** building cloud-native, serverless systems with **.NET** and **Angular** on **AWS** and **GCP**. I own features end-to-end, from UI to infrastructure, and I build AI agent tooling that automates testing and engineering workflows.
 
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-trophies.vercel.app/?username=KiOnCloud&theme=tokyonight&no-frame=true&row=1&column=7" alt="Trophies"/>
-</div>
+| | |
+|:--|:--|
+| **Now** | Dev lead of a 7-person team building a workspace-booking platform on NestJS, Angular, DynamoDB, Fargate and CDK |
+| **Applied AI** | Sub-lead of my company's applied-AI group, building agent kits on Claude Code for testers and developers |
+| **Systems** | Designed a near-real-time, event-driven platform serving 150k devices and built for 500k+ |
+| **Certified** | AWS Solutions Architect – Professional · Solutions Architect – Associate · Developer – Associate |
 
 ---
 
-## 💡 Random Dev Quote
+### Toolbox
 
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote"/>
-</div>
-
----
-
-<div align="center">
-
-### 💼 Open to Opportunities
-
-**Full-time positions** • **Contract work** • **Technical collaborations**
-
-[![LinkedIn](https://img.shields.io/badge/Let's_Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/trungkiendev/)
-
-<img src="https://komarev.com/ghpvc/?username=KiOnCloud&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
-
-</div>
+| | |
+|:--|:--|
+| **Languages** | TypeScript · C# · Python |
+| **Frameworks** | .NET · NestJS · Angular |
+| **Cloud** | AWS · GCP · Firebase · Google Workspace |
+| **DevOps & IaC** | AWS CDK · CloudFormation · Terraform · Docker |
+| **Databases** | Oracle · MySQL · DynamoDB · Aurora |
+| **Testing** | Jest · xUnit |
+| **AI tooling** | Claude Code · Agent Skills · MCP |
 
 ---
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=100&section=footer" />
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=KiOnCloud&hide_border=true&background=1F1E1D&ring=D97757&fire=D97757&currStreakNum=FAF9F5&sideNums=FAF9F5&currStreakLabel=D97757&sideLabels=FAF9F5&dates=B0AEA5&stroke=3A3936">
+    <img src="https://streak-stats.demolab.com?user=KiOnCloud&hide_border=true&background=F0EEE6&ring=D97757&fire=D97757&currStreakNum=141413&sideNums=141413&currStreakLabel=D97757&sideLabels=141413&dates=5E5D59&stroke=D9D6CC" alt="GitHub contribution streak">
+  </picture>
+</p>
+
+<p align="center">
+  <sub>Open to full-time roles, contract work and technical collaborations.</sub>
+</p>
