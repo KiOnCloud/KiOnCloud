@@ -21,8 +21,8 @@
 Full-stack engineer building cloud-native, serverless systems with **.NET** and **Angular** on **AWS** and **GCP**. I own features end-to-end, from UI to infrastructure, and I build AI agent tooling that automates testing and engineering workflows.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img src="assets/stats-light.svg" width="100%" alt="3+ years on AWS and GCP. 150k devices served, built for 500k+. 7-person product team led. 3 AWS certifications including Solutions Architect Professional.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=2">
+  <img src="assets/stats-light.svg?v=2" width="100%" alt="3+ years on AWS and GCP. 150k devices served, built for 500k+. 7-person product team led. 3 AWS certifications including Solutions Architect Professional.">
 </picture>
 
 <picture>
@@ -38,8 +38,8 @@ Full-stack engineer building cloud-native, serverless systems with **.NET** and 
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg">
-  <img src="assets/toolbox-light.svg" width="100%" alt="Languages: TypeScript, C#, Python. Frameworks: .NET, NestJS, Angular. Cloud: AWS, GCP, Firebase, Google Workspace. DevOps and IaC: AWS CDK, CloudFormation, Terraform, Docker. Databases: Oracle, MySQL, DynamoDB, Aurora. Testing: Jest, xUnit. AI tooling: Claude Code, Agent Skills, MCP.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg?v=2">
+  <img src="assets/toolbox-light.svg?v=2" width="100%" alt="Languages: TypeScript, C#, Python. Frameworks: .NET, NestJS, Angular. Cloud: AWS, GCP, Firebase, Google Workspace. DevOps and IaC: AWS CDK, CloudFormation, Terraform, Docker. Databases: Oracle, MySQL, DynamoDB, Aurora. Testing: Jest, xUnit. AI tooling: Claude Code, Agent Skills, MCP.">
 </picture>
 
 <br>
