@@ -38,8 +38,8 @@ Full-stack engineer building cloud-native, serverless systems with **.NET** and 
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg?v=2">
-  <img src="assets/toolbox-light.svg?v=2" width="100%" alt="Languages: TypeScript, C#, Python. Frameworks: .NET, NestJS, Angular. Cloud: AWS, GCP, Firebase, Google Workspace. DevOps and IaC: AWS CDK, CloudFormation, Terraform, Docker. Databases: Oracle, MySQL, DynamoDB, Aurora. Testing: Jest, xUnit. AI tooling: Claude Code, Agent Skills, MCP.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg?v=3">
+  <img src="assets/toolbox-light.svg?v=3" width="100%" alt="Languages: TypeScript, C#, Python. Frameworks: .NET, NestJS, Angular. Cloud: AWS, GCP, Firebase, Google Workspace. DevOps and IaC: AWS CDK, CloudFormation, Terraform, Docker. Databases: Oracle, MySQL, DynamoDB, Aurora. Testing: Jest, xUnit. AI tooling: Claude Code, Agent Skills, MCP, Mausbot.">
 </picture>
 
 <br>
